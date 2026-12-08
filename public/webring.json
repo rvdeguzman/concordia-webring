@@ -113,6 +113,18 @@
       "year": 2027,
       "website": "https://www.sudhansumohanty.site/",
       "program": "SOEN"
+    },
+    {
+      "name": "Aalok Sud",
+      "website": "https://aalok.space",
+      "year": 2026,
+      "program": "COMP"
+    },
+    {
+      "name": "Michel Habre",
+      "website": "https://michel-habre-portfolio.michel308.chatgpt.site",
+      "year": 2029,
+      "program": "COMP"
     }
   ]
 }
